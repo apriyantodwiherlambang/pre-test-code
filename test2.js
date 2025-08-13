@@ -1,0 +1,11 @@
+function isPalindrome(str) {
+  let output = "";
+
+  for (let i = str.length - 1; i >= 0; i--) {
+    output += str[i];
+  }
+  return output === str;
+}
+
+console.log(isPalindrome("racecar")); // true
+console.log(isPalindrome("hello")); // false
